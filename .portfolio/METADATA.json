@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "repository": {
+    "name": "gabinete-digital",
+    "url": "https://github.com/mkokol-cc/gabinete-digital",
+    "visibility": "PUBLIC",
+    "type": "frontend",
+    "status": "activo/reciente",
+    "is_demo": false,
+    "created_at": "2026-05-06",
+    "last_activity": "2026-08-07",
+    "default_branch": "main"
+  },
+  "technical": {
+    "languages": [
+      "HTML",
+      "JavaScript",
+      "SCSS",
+      "TypeScript"
+    ],
+    "frameworks": [
+      "Angular CLI workspace",
+      "Angular ^17.3.0",
+      "TypeScript"
+    ],
+    "libraries": [
+      "RxJS"
+    ],
+    "databases": [],
+    "architecture": [],
+    "integrations": [],
+    "infrastructure": [],
+    "testing_tools": [
+      "Pruebas unitarias frontend (*.spec.ts)"
+    ],
+    "capabilities": [
+      "Formularios reactivos y validaciones",
+      "Routing SPA"
+    ]
+  },
+  "functional": {
+    "domain": "portfolio/web personal",
+    "main_objective": "Proyecto frontend en dominio portfolio/web personal (objetivo inferido).",
+    "implemented_features": [
+      "Interfaz frontend basada en componentes Angular (78 componentes)",
+      "Navegación por rutas SPA (40 rutas detectadas)",
+      "Mecanismos de autenticación/autorización (indicios en código/config)",
+      "Presencia de pruebas automatizadas (5 archivos de test/spec)",
+      "Generación/exportación de PDF (indicio)",
+      "Manejo de archivos/uploads (indicio)"
+    ],
+    "partial_features": [
+      "Pipeline CI/CD"
+    ],
+    "planned_features": []
+  },
+  "evaluation": {
+    "technical_complexity": 4,
+    "implementation_depth": 5,
+    "technical_quality": 5,
+    "professional_relevance": 5,
+    "portfolio_potential": 5,
+    "documentation_quality": 6,
+    "confidence": 8
+  },
+  "professional_profiles": [
+    "Frontend Developer",
+    "Angular Developer",
+    "QA Automation (básico)"
+  ],
+  "limitations": [
+    "No se observó configuración de CI/CD en los archivos inspeccionados.",
+    "Análisis basado en inspección remota por API de archivos clave (sin clonado ni ejecución); pueden existir módulos no cubiertos."
+  ],
+  "analysis": {
+    "date": "2026-12-09",
+    "version": 1,
+    "completeness": "alta (cobertura amplia de archivos clave)",
+    "files_inspected": 62,
+    "files_total": 2898
+  }
+}
